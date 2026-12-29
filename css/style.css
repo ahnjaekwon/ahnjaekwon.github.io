@@ -475,6 +475,10 @@ section { position: relative; }
   margin-top: 54px; padding-top: 26px;
   border-top: 1px solid var(--line); max-width: 680px;
 }
+.note-lead sup, .note-block sup {
+  font-size: 0.62em; line-height: 0; vertical-align: super;
+  color: var(--gold); margin-left: 1px; font-family: "Cormorant Garamond", serif;
+}
 .note-block {
   max-width: 680px; margin-top: 28px; padding: 26px 30px;
   border-left: 2px solid var(--gold);
